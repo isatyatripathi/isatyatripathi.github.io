@@ -38,3 +38,10 @@ test("keeps key recruiter actions visible", () => {
     assert.equal(page.includes(action), true, `Missing action ${action}`);
   }
 });
+
+test("publishes the résumé at its configured download path", () => {
+  const resumePath = content.match(/path:\s*"([^"]+\.pdf)"/)?.[1];
+
+  assert.ok(resumePath, "Missing résumé PDF path");
+  assert.equal(fs.existsSync(new URL(`../public${resumePath}`, import.meta.url)), true);
+});
