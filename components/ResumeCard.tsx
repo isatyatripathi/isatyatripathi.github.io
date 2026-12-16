@@ -9,8 +9,9 @@ export function ResumeCard() {
         <h2>Prefer the concise version?</h2>
         <p>{portfolio.resume.description}</p>
         <ul className="resume-highlights">
-          <li>10 years across hands-on engineering, architecture, and people leadership</li>
-          <li>Verified delivery, reliability, customer, and team-growth outcomes</li>
+          <li>10+ years across hands-on engineering, architecture, and people leadership</li>
+          <li>32 consecutive production releases without rollbacks</li>
+          <li>Verified reliability, customer, and team-growth outcomes</li>
           <li>Experience across .NET, AWS, Azure, distributed systems, and AI-assisted engineering</li>
         </ul>
       </div>

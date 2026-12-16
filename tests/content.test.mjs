@@ -28,8 +28,23 @@ test("includes every requested core expertise category", () => {
 });
 
 test("includes only verified headline metrics", () => {
-  for (const metric of ["30+", "89%", "91%", "73%", 'value: "9"', "10+"]) {
+  for (const metric of ['value: "32"', "89%", "91%", "73%", 'value: "9+"', "10+"]) {
     assert.equal(content.includes(metric), true, `Missing metric ${metric}`);
+  }
+});
+
+test("matches the résumé's experience, tools, and recognition", () => {
+  for (const detail of [
+    "29 Experian Spot Awards",
+    "Robot Framework",
+    "Vue.js",
+    "System Engineer Intern",
+    "Jan 2016",
+    "Dec 2017",
+    "June 2014 – July 2018",
+    "without duplicate processing",
+  ]) {
+    assert.equal(content.includes(detail), true, `Missing résumé detail ${detail}`);
   }
 });
 
