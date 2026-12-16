@@ -82,7 +82,7 @@ export default function HomePage() {
                 Leading <span>high‑impact</span> teams.
               </h1>
               <p className="hero-description">
-                Senior Staff Engineer at Experian with 10 years of experience designing and delivering
+                Senior Staff Engineer at Experian with 10+ years of experience designing and delivering
                 mission-critical platforms across .NET, AWS, and Azure. I lead distributed teams, drive
                 cloud modernization, and build the engineering practices behind dependable delivery.
               </p>
@@ -292,7 +292,6 @@ export default function HomePage() {
               <aside className="credentials-card">
                 <p className="eyebrow">Education & credentials</p>
                 <h3>{portfolio.education.degree}</h3>
-                <p>{portfolio.education.specialization}</p>
                 <p>{portfolio.education.institution} · {portfolio.education.years}</p>
                 <hr />
                 <h4>Certifications</h4>

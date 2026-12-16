@@ -16,12 +16,12 @@ clarity, engineering practices, and coaching that help distributed teams deliver
 
 ## Primary proof points
 
-- 10 years in software engineering.
-- 30+ production releases with zero rollbacks.
+- 10+ years in software engineering.
+- 32 consecutive production releases without rollbacks.
 - 89% lower release time-to-market.
 - 91% lower production failure rate.
 - 73% improvement in Customer Happiness Index.
-- 9 engineers line-managed and 10+ mentored.
+- A distributed team of 9+ engineers led and more than nine engineers mentored.
 
 Internal product and platform names are intentionally generalized. No telephone
 number is published.

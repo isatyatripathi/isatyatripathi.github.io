@@ -73,7 +73,6 @@ export type Portfolio = {
   recognition: Recognition[];
   education: {
     degree: string;
-    specialization: string;
     institution: string;
     years: string;
   };
